@@ -246,10 +246,9 @@ const graph = compileHybridRetrievalGraph(
 );
 
 const SAMPLE_QUERIES = [
-  // 'PO-20250409-K9 滤芯订单',
   "家里无线老是断断续续的咋整啊",
-  // '那个黑凉粉粉怎么冲不结块',
-  // '明火炖太久汤汁又黏又涩，起锅前要怎么处理才不腻',
+  '那个黑凉粉粉怎么冲不结块',
+  '明火炖太久汤汁又黏又涩，起锅前要怎么处理才不腻',
 ];
 
 const graph = compileHybridRetrievalGraph(
